@@ -1,0 +1,24 @@
+# Build output
+bin/
+/trello-cli
+/trel
+*.test
+*.out
+
+# Local project board link (contains a board id, no secrets)
+.trello-cli.json
+.trel.json
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+
+# Editor and OS state
+.DS_Store
+.idea/
+.vscode/
+*.log
