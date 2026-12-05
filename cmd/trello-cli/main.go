@@ -3,7 +3,7 @@ package main
 import (
 	"os"
 
-	"github.com/atheerium/3lucli/internal/cli"
+	"github.com/atheerium/trello-cli/internal/cli"
 )
 
 func main() {

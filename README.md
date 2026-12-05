@@ -1,4 +1,4 @@
-# 3LUCLI — `trello-cli`
+# trello-cli
 
 **A Trello CLI designed for agents, not for eyes.**
 
@@ -8,7 +8,7 @@ codes, no prompts, and an explicit dry run before anything is written.
 
 It is one static Go binary with zero third-party dependencies.
 
-- Repository: <https://github.com/atheerium/3LUCLI>
+- Repository: <https://github.com/atheerium/trello-cli>
 - Binary: `trello-cli`
 - Go: 1.23 or newer
 - License: MIT
@@ -19,7 +19,7 @@ Copy this prompt into your coding agent. It installs the tool, asks you for the
 board, and links the current project:
 
 ```text
-Install and configure 3LUCLI (the `trello-cli` binary) for me.
+Install and configure `trello-cli` for me.
 
 Rules:
 - Do not print, commit, or paste my Trello API key or token anywhere.
@@ -29,7 +29,7 @@ Steps:
 1. Check `go version` (need Go 1.23 or newer) and `git --version`.
    If Go is missing, stop and give me the install command for my OS.
 2. Install the CLI:
-       go install github.com/atheerium/3lucli/cmd/trello-cli@latest
+       go install github.com/atheerium/trello-cli/cmd/trello-cli@latest
    Make sure "$(go env GOPATH)/bin" is on PATH. If it is not, tell me the
    line to add to my shell profile and do not edit it without asking.
 3. Run `trello-cli doctor`. If credentials are missing:
@@ -57,7 +57,7 @@ command uses that board automatically.
 ### With Go (recommended)
 
 ```sh
-go install github.com/atheerium/3lucli/cmd/trello-cli@latest
+go install github.com/atheerium/trello-cli/cmd/trello-cli@latest
 ```
 
 The binary lands in `$(go env GOPATH)/bin`. Make sure that directory is on
@@ -71,8 +71,8 @@ export PATH="$(go env GOPATH)/bin:$PATH"
 ### From source
 
 ```sh
-git clone https://github.com/atheerium/3LUCLI.git
-cd 3LUCLI
+git clone https://github.com/atheerium/trello-cli.git
+cd trello-cli
 CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o bin/trello-cli ./cmd/trello-cli
 install -m 0755 bin/trello-cli ~/.local/bin/trello-cli
 ```

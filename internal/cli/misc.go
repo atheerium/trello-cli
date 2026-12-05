@@ -6,7 +6,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/atheerium/3lucli/internal/config"
+	"github.com/atheerium/trello-cli/internal/config"
 )
 
 func runSearch(a *App, pos []string) error {

@@ -11,11 +11,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/atheerium/3lucli/internal/config"
-	"github.com/atheerium/3lucli/internal/trello"
+	"github.com/atheerium/trello-cli/internal/config"
+	"github.com/atheerium/trello-cli/internal/trello"
 )
 
-const Version = "1.2.0"
+const Version = "1.3.0"
 
 var errDryRun = errors.New("dry run")
 

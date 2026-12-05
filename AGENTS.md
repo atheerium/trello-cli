@@ -1,7 +1,7 @@
 # trello-cli - agent notes
 
 `trello-cli` is a Trello CLI whose primary user is an agent. It is published as
-`github.com/atheerium/3LUCLI`; the installed binary is `trello-cli`. The README
+`github.com/atheerium/trello-cli`; the installed binary is `trello-cli`. The README
 is the user manual; this file is the contract to preserve when changing code.
 
 ## Build and verification gates

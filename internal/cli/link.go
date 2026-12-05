@@ -4,7 +4,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/atheerium/3lucli/internal/config"
+	"github.com/atheerium/trello-cli/internal/config"
 )
 
 func invalidLinkErr(path string, err error) *CodedError {
