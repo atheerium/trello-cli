@@ -206,7 +206,9 @@ Board commands without an explicit board search the working directory and then
 its parents, so any subdirectory of the repo uses the same board. Run
 `trello-cli link` at the repository root to cover the checkout, or in a
 subdirectory to give that nested project its own board. The file can be
-committed, or ignored if each teammate links their own board.
+committed, or ignored if each teammate links their own board. This repository
+ignores it by default; remove that line from your own project's `.gitignore`
+if you want to commit the board choice.
 
 Board precedence for commands that accept a board:
 
